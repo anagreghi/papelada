@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papelada: recibo, proposta e contrato em PDF</title>
+<meta name="description" content="API em Rust que gera recibos, propostas e contratos em PDF.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23a80f3c' d='M5 6h9v20H5z'/%3E%3Cpath fill='%23edb9c8' d='M16 6h11v20H16z'/%3E%3C/svg%3E">
+<link rel="preload" href="/fontes/extrabold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/pagina.css">
+</head>
+<body>
+<header class="topo">
+  <span class="nome">Papelada</span>
+  <nav><a href="#api">Usar a API</a><a href="/docs/">Documentação</a></nav>
+</header>
+
+<main>
+  <form class="frase" id="frase" autocomplete="off">
+    <h1 class="so-leitor">Gere recibo, proposta e contrato em PDF</h1>
+    <p>
+      <span class="lacuna"><input id="empresa" aria-label="Quem presta o serviço" maxlength="60" value="Estúdio Marola"></span>
+      vai cobrar
+      <span class="lacuna"><input id="valor" aria-label="Valor em reais" inputmode="decimal" maxlength="17" value="R$ 4.800,00"></span>
+      de
+      <span class="lacuna"><input id="cliente" aria-label="Cliente" maxlength="60" value="Padaria Aurora"></span>
+      por
+      <span class="lacuna"><textarea id="servico" aria-label="Serviço" maxlength="90" rows="1">criação de site institucional</textarea></span>
+    </p>
+  </form>
+
+  <section class="mesa" aria-label="Documentos gerados">
+    <div class="papeis">
+      <div class="apoio">
+        <p class="instrucao">Mude a frase ou a cor. Os três PDFs mudam junto.</p>
+        <fieldset class="cores">
+          <legend>Cor da marca</legend>
+          <div id="amostras"></div>
+        </fieldset>
+        <p class="aviso" id="aviso" role="status"></p>
+      </div>
+      <article class="papel" data-tipo="proposta"></article>
+      <article class="papel" data-tipo="contrato"></article>
+      <article class="papel" data-tipo="recibo"></article>
+    </div>
+  </section>
+
+  <section class="api" id="api">
+    <div>
+      <h2>O mesmo resultado, direto do seu sistema</h2>
+      <p>Envie os dados em JSON e receba o PDF na resposta. Este é o pedido do recibo acima.</p>
+      <ul class="rotas">
+        <li><code>POST /v1/recibos</code></li>
+        <li><code>POST /v1/propostas</code></li>
+        <li><code>POST /v1/contratos</code></li>
+      </ul>
+      <p>A API confere CPF e CNPJ, escreve o valor por extenso, soma itens e parcelas e ajusta a cor para o texto continuar legível.</p>
+    </div>
+    <pre tabindex="0" aria-label="Exemplo de pedido"><code id="pedido"></code></pre>
+  </section>
+</main>
+
+<footer>
+  <p>As pessoas e empresas dos exemplos são fictícias. O contrato é um modelo básico: peça a revisão de um advogado antes de usar.</p>
+</footer>
+
+<template id="molde">
+  <div class="folhas"><img alt="" width="1000" height="1414"></div>
+  <div class="legenda">
+    <h2></h2>
+    <div class="paginas">
+      <button type="button" class="anterior" aria-label="Página anterior"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+      <span></span>
+      <button type="button" class="proxima" aria-label="Próxima página"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+    </div>
+    <button type="button" class="baixar">Baixar PDF</button>
+  </div>
+</template>
+<script src="/pagina.js" type="module"></script>
+</body>
+</html>

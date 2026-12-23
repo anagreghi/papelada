@@ -1,0 +1,27 @@
+{
+  "numero": "018",
+  "emitente": {
+    "nome": "Estúdio Marola",
+    "documento": "123.456.789-09",
+    "email": "ola@estudiomarola.example",
+    "telefone": "(48) 5550-0142"
+  },
+  "cliente": { "nome": "Padaria Aurora", "documento": "12.ABC.345/01DE-35" },
+  "titulo": "Criação de site institucional",
+  "resumo": "O trabalho começa por uma conversa sobre o que o negócio precisa e termina com tudo publicado e funcionando. Você aprova cada etapa antes de a próxima começar, então não há surpresa no final.",
+  "etapas": [
+    { "nome": "Conversa e planejamento", "descricao": "Entendemos o objetivo, o público e o que precisa estar pronto primeiro.", "dias": 5 },
+    { "nome": "Desenho", "descricao": "Você recebe as telas principais para comentar e aprovar.", "dias": 10 },
+    { "nome": "Construção", "descricao": "Montamos tudo e mostramos o andamento toda semana.", "dias": 18 },
+    { "nome": "Ajustes e entrega", "descricao": "Testes, correções e uma explicação de como usar no dia a dia.", "dias": 7 }
+  ],
+  "itens": [
+    { "descricao": "Planejamento", "quantidade": 1, "valor_unitario_centavos": 80000 },
+    { "descricao": "Desenho e construção", "quantidade": 1, "valor_unitario_centavos": 340000 },
+    { "descricao": "Mês de acompanhamento após a entrega", "quantidade": 2, "valor_unitario_centavos": 30000 }
+  ],
+  "pagamento": "Metade para começar e metade na entrega, por Pix ou boleto.",
+  "data": "2027-01-11",
+  "validade": "2027-01-29",
+  "cor": "#a80f3c"
+}

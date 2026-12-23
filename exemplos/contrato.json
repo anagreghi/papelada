@@ -1,0 +1,34 @@
+{
+  "numero": "018",
+  "contratante": {
+    "nome": "Padaria Aurora",
+    "documento": "12.ABC.345/01DE-35",
+    "email": "contato@padariaaurora.example",
+    "endereco": "Rua das Acácias, 120, Florianópolis, SC"
+  },
+  "contratado": {
+    "nome": "Estúdio Marola",
+    "documento": "123.456.789-09",
+    "email": "ola@estudiomarola.example",
+    "endereco": "Rua do Farol, 45, Florianópolis, SC"
+  },
+  "objeto": "criação de site institucional",
+  "entregas": [
+    "Plano do projeto, com objetivos e lista de conteúdos.",
+    "Desenho das telas principais, para celular e computador.",
+    "Versão final publicada, com os arquivos do projeto.",
+    "Dois meses de acompanhamento após a entrega."
+  ],
+  "parcelas": [
+    { "descricao": "Entrada, na assinatura do contrato", "valor_centavos": 240000 },
+    { "descricao": "Saldo, na entrega final", "valor_centavos": 240000 }
+  ],
+  "inicio": "2027-01-18",
+  "termino": "2027-02-26",
+  "revisoes": 2,
+  "aviso_dias": 15,
+  "foro": "Florianópolis, SC",
+  "cidade": "Florianópolis",
+  "data": "2027-01-15",
+  "cor": "#a80f3c"
+}

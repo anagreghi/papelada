@@ -1,0 +1,16 @@
+{
+  "numero": "0042",
+  "emitente": {
+    "nome": "Estúdio Marola",
+    "documento": "123.456.789-09",
+    "email": "ola@estudiomarola.example",
+    "telefone": "(48) 5550-0142"
+  },
+  "pagador": { "nome": "Padaria Aurora", "documento": "12.ABC.345/01DE-35" },
+  "valor_centavos": 480000,
+  "referente_a": "criação de site institucional",
+  "forma_pagamento": "Pix",
+  "cidade": "Florianópolis",
+  "data": "2027-02-26",
+  "cor": "#a80f3c"
+}
